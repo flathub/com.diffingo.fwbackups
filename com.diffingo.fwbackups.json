@@ -35,8 +35,8 @@
                 {
                     "type": "git",
                     "url": "https://github.com/stewartadam/fwbackups.git",
-                    "tag": "v1.44.0",
-                    "commit": "88428ac8a66c836a66cbf6289a0f740ceaf1e57f",
+                    "tag": "v1.44.1",
+                    "commit": "0a3a198aafaa42cd3e1f4e91e209131a2664a89c",
                     "x-checker-data": {
                         "type": "git",
                         "tag-pattern": "^v(\\d+\\.\\d+\\.\\d+)$"
