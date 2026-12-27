@@ -10,6 +10,7 @@
         "--device=dri",
         "--socket=wayland",
         "--filesystem=host",
+        "--filesystem=~/.var/app",
         "--share=network",
         "--socket=ssh-auth",
         "--talk-name=org.freedesktop.Flatpak"
@@ -34,8 +35,8 @@
                 {
                     "type": "git",
                     "url": "https://github.com/stewartadam/fwbackups.git",
-                    "tag": "v1.43.8",
-                    "commit": "8f089c8bb537616a7508383e78dc37359d0cd9d2",
+                    "tag": "v1.44.2",
+                    "commit": "4812579566269bf3baece674b94e29f2f76f6ff1",
                     "x-checker-data": {
                         "type": "git",
                         "tag-pattern": "^v(\\d+\\.\\d+\\.\\d+)$"
